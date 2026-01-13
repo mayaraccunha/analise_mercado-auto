@@ -1,0 +1,21 @@
+# --- Ambientes Virtuais ---
+venv/
+.env
+env/
+.venv/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+
+# --- Jupyter Notebooks (Se usar) ---
+.ipynb_checkpoints/
+
+# --- Sistema Operacional ---
+.DS_Store
+Thumbs.db
+
+# --- Dados (Opcional) ---
+# Se o CSV for muito grande (>100mb), o GitHub bloqueia.
+# Se quiser ignorar os dados brutos e subir apenas o tratado:
+dataset_hatches_massivo.csv
